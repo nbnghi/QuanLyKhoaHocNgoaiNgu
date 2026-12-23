@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phiếu Khảo Sát Năng Lực Đầu Vào</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Times+New+Roman&display=swap');
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #E2E8F0;
+            color: #111111;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 30px;
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .page-container {
+            width: 820px;
+            min-height: 1120px;
+            background: #FFFFFF;
+            padding: 55px 65px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        /* Header section */
+        .header-table {
+            width: 100%;
+            margin-bottom: 25px;
+        }
+
+        .header-left {
+            text-align: center;
+            vertical-align: top;
+            width: 55%;
+        }
+
+        .header-left h3 {
+            font-size: 13pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            line-height: 1.35;
+        }
+
+        .header-left p {
+            font-size: 12pt;
+            margin-top: 3px;
+        }
+
+        .header-line {
+            width: 140px;
+            height: 1px;
+            background: #111111;
+            margin: 6px auto 0 auto;
+        }
+
+        .header-right {
+            text-align: left;
+            vertical-align: top;
+            width: 45%;
+            padding-left: 35px;
+            font-size: 12pt;
+            line-height: 1.55;
+        }
+
+        /* Title */
+        .title-section {
+            text-align: center;
+            margin: 25px 0 25px 0;
+        }
+
+        .title-section h1 {
+            font-size: 18pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .title-section p {
+            font-size: 11pt;
+            font-style: italic;
+            margin-top: 4px;
+            color: #333333;
+        }
+
+        /* Section Headings */
+        .section-title {
+            font-size: 12pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-top: 18px;
+            margin-bottom: 12px;
+        }
+
+        /* Form Row & Dotted Lines */
+        .form-row {
+            display: flex;
+            align-items: baseline;
+            margin-bottom: 11px;
+            font-size: 12pt;
+            line-height: 1.45;
+        }
+
+        .form-label {
+            font-weight: normal;
+            white-space: nowrap;
+            margin-right: 8px;
+        }
+
+        .dots {
+            flex-grow: 1;
+            border-bottom: 1px dotted #222222;
+            height: 16px;
+        }
+
+        .divider {
+            border-top: 1px solid #333333;
+            margin: 18px 0;
+        }
+
+        /* Option Item with Square Box */
+        .options-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px 24px;
+            margin-bottom: 10px;
+        }
+
+        .options-list {
+            margin-bottom: 10px;
+        }
+
+        .option-item {
+            display: flex;
+            align-items: flex-start;
+            font-size: 12pt;
+            line-height: 1.6;
+            margin-bottom: 7px;
+        }
+
+        .square-box {
+            width: 13px;
+            height: 13px;
+            border: 1.2px solid #111111;
+            display: inline-block;
+            margin-right: 10px;
+            margin-top: 3px;
+            flex-shrink: 0;
+        }
+
+        /* Footer / Signatures */
+        .footer-date {
+            text-align: right;
+            font-size: 12pt;
+            font-style: italic;
+            margin-top: 35px;
+            margin-bottom: 20px;
+            padding-right: 20px;
+        }
+
+        .signature-table {
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .signature-col {
+            width: 50%;
+            text-align: center;
+            vertical-align: top;
+            font-size: 12pt;
+        }
+
+        .signature-col strong {
+            display: block;
+            text-transform: uppercase;
+            font-size: 12pt;
+        }
+
+        .signature-col em {
+            font-size: 10.5pt;
+            color: #444444;
+            display: block;
+            margin-top: 3px;
+        }
+
+        .signature-space {
+            height: 90px;
+        }
+
+        .signature-dots {
+            width: 220px;
+            border-bottom: 1px dotted #444444;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+
+<div class="page-container">
+    <!-- Top Header -->
+    <table class="header-table" cellpadding="0" cellspacing="0">
+        <tr>
+            <td class="header-left">
+                <h3>HỆ THỐNG ĐÀO TẠO NGOẠI NGỮ E-LEARNING</h3>
+                <p>Nền tảng Cá nhân hóa Lộ trình 4 Kỹ năng</p>
+                <div class="header-line"></div>
+            </td>
+            <td class="header-right">
+                <p><strong>Mã khảo sát:</strong> .....................................</p>
+                <p><strong>Mã học viên:</strong> .....................................</p>
+                <p><strong>Ngày khảo sát:</strong> ..... / ..... / 20.....</p>
+            </td>
+        </tr>
+    </table>
+
+    <!-- Main Title -->
+    <div class="title-section">
+        <h1>PHIẾU KHẢO SÁT NĂNG LỰC ĐẦU VÀO</h1>
+        <p>(Căn cứ đánh giá nhu cầu, năng lực và đề xuất lộ trình học tập cá nhân hóa)</p>
+    </div>
+
+    <!-- Thông tin cơ bản học viên -->
+    <div class="form-row">
+        <span class="form-label">Họ và tên học viên:</span>
+        <div class="dots"></div>
+    </div>
+    <div class="form-row">
+        <span class="form-label">Ngày sinh:</span>
+        <span style="letter-spacing: 2px;">......... / ......... / .............</span>
+        <span class="form-label" style="margin-left: 30px;">Địa chỉ email:</span>
+        <div class="dots"></div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Phần 1: Ngôn ngữ đào tạo -->
+    <div class="section-title">I. LỰA CHỌN NGÔN NGỮ ĐÀO TẠO <span style="font-size: 11pt; font-weight: normal; text-transform: none;">(Đánh dấu chọn 01 ngôn ngữ bắt đầu)</span></div>
+    <div class="options-grid">
+        <div class="option-item">
+            <span class="square-box"></span>
+            <span><strong>Tiếng Anh</strong> (Mã: EN &ndash; Khung CEFR: A1, A2, B1, B2)</span>
+        </div>
+        <div class="option-item">
+            <span class="square-box"></span>
+            <span><strong>Tiếng Trung</strong> (Mã: ZH &ndash; Chuẩn HSK: HSK 1 đến HSK 4)</span>
+        </div>
+        <div class="option-item">
+            <span class="square-box"></span>
+            <span><strong>Tiếng Hàn</strong> (Mã: KO &ndash; Chuẩn TOPIK: TOPIK 1 đến TOPIK 4)</span>
+        </div>
+        <div class="option-item">
+            <span class="square-box"></span>
+            <span><strong>Tiếng Nhật</strong> (Mã: JA &ndash; Chuẩn JLPT: N5 đến N2)</span>
+        </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Phần 2: Mục tiêu trọng tâm -->
+    <div class="section-title">II. MỤC TIÊU TRỌNG TÂM CỦA HỌC VIÊN <span style="font-size: 11pt; font-weight: normal; text-transform: none;">(Chọn 01 mục tiêu chính)</span></div>
+    <div class="options-list">
+        <div class="option-item">
+            <span class="square-box"></span>
+            <span>Giao tiếp đời sống và phản xạ tự nhiên 4 kỹ năng (Nghe &ndash; Nói &ndash; Đọc &ndash; Viết).</span>
+        </div>
+        <div class="option-item">
+            <span class="square-box"></span>
+            <span>Phục vụ công việc, phỏng vấn và thăng tiến nghề nghiệp.</span>
+        </div>
+        <div class="option-item">
+            <span class="square-box"></span>
+            <span>Luyện thi chứng chỉ quốc tế (IELTS / HSK / TOPIK / JLPT).</span>
+        </div>
+        <div class="option-item">
+            <span class="square-box"></span>
+            <span>Du học, định cư hoặc yêu thích văn hóa ngôn ngữ.</span>
+        </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Phần 3: Thời gian học mỗi ngày -->
+    <div class="section-title">III. THỜI GIAN HỌC MỖI NGÀY <span style="font-size: 11pt; font-weight: normal; text-transform: none;">(Khả năng cam kết tự học)</span></div>
+    <div class="options-grid">
+        <div class="option-item">
+            <span class="square-box"></span>
+            <span><strong>15 phút / ngày</strong> (Duy trì thói quen học tập)</span>
+        </div>
+        <div class="option-item">
+            <span class="square-box"></span>
+            <span><strong>30 phút / ngày</strong> (Tiến độ chuẩn khuyên dùng)</span>
+        </div>
+        <div class="option-item">
+            <span class="square-box"></span>
+            <span><strong>1 giờ / ngày</strong> (Bứt phá lộ trình nhanh)</span>
+        </div>
+        <div class="option-item">
+            <span class="square-box"></span>
+            <span><strong>2 giờ / ngày</strong> (Rèn luyện cường độ cao)</span>
+        </div>
+    </div>
+
+    <!-- Date line -->
+    <div class="footer-date">
+        Ngày ......... tháng ......... năm 20.........
+    </div>
+
+    <!-- Signatures -->
+    <table class="signature-table" cellpadding="0" cellspacing="0">
+        <tr>
+            <td class="signature-col">
+                <strong>CÁN BỘ KHẢO SÁT / CỐ VẤN ĐÀO TẠO</strong>
+                <em>(Ký và ghi rõ họ tên)</em>
+                <div class="signature-space"></div>
+                <div class="signature-dots"></div>
+            </td>
+            <td class="signature-col">
+                <strong>HỌC VIÊN KHẢO SÁT</strong>
+                <em>(Ký và ghi rõ họ tên)</em>
+                <div class="signature-space"></div>
+                <div class="signature-dots"></div>
+            </td>
+        </tr>
+    </table>
+</div>
+
+</body>
+</html>

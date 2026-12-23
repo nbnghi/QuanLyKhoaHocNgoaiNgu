@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký học viên - E-Learning Ngoại Ngữ</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pastel: {
+                            ocean: '#5E9CAE',
+                            'ocean-dark': '#4C8597',
+                            light: '#E6F4F7',
+                            soft: '#D9EEF2',
+                            mint: '#A8DADC',
+                            bg: '#F7FAFC',
+                            dark: '#1E293B',
+                            muted: '#475569',
+                            success: '#B7E4C7',
+                            danger: '#FFCCD5'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #F0F4F8;
+            margin: 0;
+            padding: 24px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+        }
+        .browser-mockup {
+            width: 100%;
+            max-width: 960px;
+            background: #FFFFFF;
+            border-radius: 18px;
+            box-shadow: 0 20px 45px -10px rgba(30, 41, 59, 0.12), 0 0 0 1px rgba(226, 232, 240, 0.8);
+            overflow: hidden;
+        }
+        .browser-header {
+            background: #F8FAFC;
+            border-bottom: 1px solid #E2E8F0;
+            padding: 12px 18px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .browser-dots {
+            display: flex;
+            gap: 7px;
+        }
+        .dot {
+            width: 11px;
+            height: 11px;
+            border-radius: 50%;
+        }
+        .dot-red { background: #FF5F56; }
+        .dot-yellow { background: #FFBD2E; }
+        .dot-green { background: #27C93F; }
+        .browser-url {
+            flex-grow: 1;
+            background: #FFFFFF;
+            border: 1px solid #E2E8F0;
+            border-radius: 8px;
+            padding: 6px 14px;
+            font-size: 12px;
+            color: #64748B;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            max-width: 520px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+
+<div class="browser-mockup">
+    <!-- Browser Top Bar -->
+    <div class="browser-header">
+        <div class="browser-dots">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+        </div>
+        <div class="browser-url">
+            <svg class="w-3.5 h-3.5 text-emerald-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd"></path></svg>
+            <span class="font-mono text-slate-700">http://localhost/QuanLyNgoaiNgu/index.php?action=register</span>
+        </div>
+        <div class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">Giao diện đăng ký</div>
+    </div>
+
+    <!-- App Top Navigation Bar -->
+    <header class="bg-white border-b border-slate-100 px-6 py-3.5 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-slate-900 text-white flex items-center justify-center text-lg font-bold shadow-xs">
+                🌐
+            </div>
+            <div>
+                <span class="text-base font-extrabold text-slate-900 tracking-tight leading-none block">
+                    E-Learning<span class="text-indigo-600">.</span>
+                </span>
+                <span class="text-[9px] text-slate-500 font-bold tracking-wider uppercase block mt-0.5">
+                    Học Ngoại Ngữ 4 Kỹ Năng
+                </span>
+            </div>
+        </div>
+        <div class="flex items-center gap-2">
+            <span class="text-xs text-slate-500">Đã có tài khoản?</span>
+            <span class="px-3 py-1.5 rounded-lg border border-pastel-ocean text-pastel-ocean text-xs font-semibold hover:bg-pastel-light">
+                Đăng nhập
+            </span>
+        </div>
+    </header>
+
+    <!-- Main Content Area: Form Card -->
+    <main class="bg-pastel-bg py-8 px-4 flex justify-center">
+        <div class="w-full max-w-md bg-white border border-[#E6F4F7] rounded-2xl shadow-sm p-7 sm:p-8">
+            
+            <!-- Card Header -->
+            <div class="text-center mb-6">
+                <div class="w-14 h-14 bg-pastel-light text-pastel-ocean text-3xl rounded-2xl flex items-center justify-center mx-auto mb-3 shadow-xs">
+                    🎓
+                </div>
+                <h1 class="text-2xl font-bold text-pastel-dark">Đăng ký học viên miễn phí</h1>
+                <p class="text-xs text-pastel-muted mt-1.5">Bắt đầu lộ trình rèn luyện 4 kỹ năng ngay hôm nay</p>
+            </div>
+
+            <!-- Form -->
+            <form class="space-y-4" onsubmit="return false;">
+                
+                <!-- Field 1: Họ và tên -->
+                <div>
+                    <label class="block text-xs font-semibold text-pastel-dark mb-1.5 flex items-center justify-between">
+                        <span>Họ và tên của bạn</span>
+                        <span class="text-[11px] text-rose-500 font-normal">* bắt buộc</span>
+                    </label>
+                    <input type="text" value="Nguyễn Văn An" placeholder="Ví dụ: Nguyễn Văn An"
+                           class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-800 bg-white focus:outline-none focus:border-pastel-ocean focus:ring-2 focus:ring-pastel-ocean/20 transition shadow-xs">
+                </div>
+
+                <!-- Field 2: Email -->
+                <div>
+                    <label class="block text-xs font-semibold text-pastel-dark mb-1.5 flex items-center justify-between">
+                        <span>Địa chỉ email</span>
+                        <span class="text-[11px] text-rose-500 font-normal">* bắt buộc</span>
+                    </label>
+                    <input type="email" value="an.nguyen@example.com" placeholder="an.nguyen@example.com"
+                           class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-800 bg-white focus:outline-none focus:border-pastel-ocean focus:ring-2 focus:ring-pastel-ocean/20 transition shadow-xs">
+                </div>
+
+                <!-- Field 3: Số điện thoại -->
+                <div>
+                    <label class="block text-xs font-semibold text-pastel-dark mb-1.5 flex items-center justify-between">
+                        <span>Số điện thoại (tùy chọn)</span>
+                        <span class="text-[11px] text-slate-400 font-normal">không bắt buộc</span>
+                    </label>
+                    <input type="text" value="0901234567" placeholder="0901234567"
+                           class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-800 bg-white focus:outline-none focus:border-pastel-ocean focus:ring-2 focus:ring-pastel-ocean/20 transition shadow-xs">
+                </div>
+
+                <!-- Field 4: Ngày sinh -->
+                <div>
+                    <label class="block text-xs font-semibold text-pastel-dark mb-1.5">
+                        <span>Ngày sinh</span>
+                    </label>
+                    <input type="date" value="2003-05-15"
+                           class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-800 bg-white focus:outline-none focus:border-pastel-ocean focus:ring-2 focus:ring-pastel-ocean/20 transition shadow-xs">
+                </div>
+
+                <!-- Field 5: Mật khẩu -->
+                <div>
+                    <label class="block text-xs font-semibold text-pastel-dark mb-1.5 flex items-center justify-between">
+                        <span>Mật khẩu</span>
+                        <span class="text-[11px] text-rose-500 font-normal">* tối thiểu 6 ký tự</span>
+                    </label>
+                    <div class="relative">
+                        <input type="password" value="••••••••" placeholder="Tối thiểu 6 ký tự"
+                               class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-sm text-slate-800 bg-white focus:outline-none focus:border-pastel-ocean focus:ring-2 focus:ring-pastel-ocean/20 transition shadow-xs">
+                        <span class="absolute right-3.5 top-1/2 -translate-y-1/2 text-slate-400 cursor-pointer text-xs">👁️</span>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="button" class="w-full py-3.5 bg-pastel-ocean hover:bg-pastel-ocean-dark text-white font-bold rounded-xl text-sm transition shadow-sm mt-3 flex items-center justify-center gap-2">
+                    <span>✨</span>
+                    <span>Tạo tài khoản học viên</span>
+                </button>
+            </form>
+
+            <!-- Card Footer Link -->
+            <div class="mt-6 pt-4 border-t border-slate-100 text-center text-xs text-pastel-muted">
+                Đã có tài khoản? 
+                <span class="text-pastel-ocean font-bold underline cursor-pointer ml-1">Đăng nhập tại đây</span>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Sub Footer Note -->
+    <footer class="bg-white border-t border-slate-100 px-6 py-2.5 text-center text-[11px] text-slate-400">
+        Hệ thống Học ngoại ngữ trực tuyến & Cá nhân hóa lộ trình 4 kỹ năng • Bản quyền đồ án tốt nghiệp
+    </footer>
+</div>
+
+</body>
+</html>

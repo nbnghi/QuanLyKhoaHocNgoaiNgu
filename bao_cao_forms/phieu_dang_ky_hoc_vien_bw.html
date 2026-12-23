@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phiếu Đăng Ký Học Viên</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Times+New+Roman&display=swap');
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #E2E8F0;
+            color: #111111;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 30px;
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .page-container {
+            width: 820px;
+            min-height: 1120px;
+            background: #FFFFFF;
+            padding: 65px 70px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* Header section */
+        .header-table {
+            width: 100%;
+            margin-bottom: 30px;
+        }
+
+        .header-left {
+            text-align: center;
+            vertical-align: top;
+            width: 55%;
+        }
+
+        .header-left h3 {
+            font-size: 13pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            line-height: 1.4;
+        }
+
+        .header-left p {
+            font-size: 12pt;
+            margin-top: 4px;
+        }
+
+        .header-line {
+            width: 140px;
+            height: 1px;
+            background: #111111;
+            margin: 8px auto 0 auto;
+        }
+
+        .header-right {
+            text-align: left;
+            vertical-align: top;
+            width: 45%;
+            padding-left: 35px;
+            font-size: 12pt;
+            line-height: 1.65;
+        }
+
+        /* Title */
+        .title-section {
+            text-align: center;
+            margin: 25px 0 35px 0;
+        }
+
+        .title-section h1 {
+            font-size: 19pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .title-section p {
+            font-size: 11.5pt;
+            font-style: italic;
+            margin-top: 6px;
+            color: #333333;
+        }
+
+        /* Section Headings */
+        .section-title {
+            font-size: 12.5pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-top: 24px;
+            margin-bottom: 16px;
+            letter-spacing: 0.3px;
+        }
+
+        /* Form Row & Dotted Lines */
+        .form-row {
+            display: flex;
+            align-items: baseline;
+            margin-bottom: 16px;
+            font-size: 12pt;
+            line-height: 1.5;
+        }
+
+        .form-label {
+            font-weight: normal;
+            white-space: nowrap;
+            margin-right: 8px;
+        }
+
+        .dots {
+            flex-grow: 1;
+            border-bottom: 1px dotted #222222;
+            height: 17px;
+        }
+
+        /* Photo Box */
+        .photo-box {
+            width: 120px;
+            height: 155px;
+            border: 1px solid #222222;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11.5pt;
+            color: #333333;
+            float: right;
+            margin-left: 20px;
+            margin-bottom: 10px;
+            background: #FAFAFA;
+        }
+
+        .clear {
+            clear: both;
+        }
+
+        .divider {
+            border-top: 1px solid #333333;
+            margin: 24px 0;
+        }
+
+        /* Checkbox items */
+        .square-box {
+            width: 13.5px;
+            height: 13.5px;
+            border: 1.2px solid #111111;
+            display: inline-block;
+            margin-right: 8px;
+            margin-top: 3px;
+            flex-shrink: 0;
+        }
+
+        /* Footer / Signatures */
+        .footer-date {
+            text-align: right;
+            font-size: 12pt;
+            font-style: italic;
+            margin-top: 45px;
+            margin-bottom: 25px;
+            padding-right: 25px;
+        }
+
+        .signature-table {
+            width: 100%;
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
+
+        .signature-col {
+            width: 50%;
+            text-align: center;
+            vertical-align: top;
+            font-size: 12pt;
+        }
+
+        .signature-col strong {
+            display: block;
+            text-transform: uppercase;
+            font-size: 12pt;
+        }
+
+        .signature-col em {
+            font-size: 11pt;
+            color: #444444;
+            display: block;
+            margin-top: 4px;
+        }
+
+        .signature-space {
+            height: 100px;
+        }
+
+        .signature-dots {
+            width: 220px;
+            border-bottom: 1px dotted #444444;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+
+<div class="page-container">
+    <div>
+        <!-- Top Header -->
+        <table class="header-table" cellpadding="0" cellspacing="0">
+            <tr>
+                <td class="header-left">
+                    <h3>HỆ THỐNG ĐÀO TẠO NGOẠI NGỮ E-LEARNING</h3>
+                    <p>Nền tảng Cá nhân hóa Lộ trình 4 Kỹ năng</p>
+                    <div class="header-line"></div>
+                </td>
+                <td class="header-right">
+                    <p><strong>Mã học viên:</strong> .....................................</p>
+                    <p><strong>Số hồ sơ:</strong> ..........................................</p>
+                    <p><strong>Ngày tiếp nhận:</strong> ..... / ..... / 20.....</p>
+                </td>
+            </tr>
+        </table>
+
+        <!-- Main Title -->
+        <div class="title-section">
+            <h1>PHIẾU ĐĂNG KÝ HỌC VIÊN</h1>
+            <p>(Biểu mẫu thiết lập hồ sơ học tập trực tuyến)</p>
+        </div>
+
+        <!-- Section I: Thông tin cá nhân học viên -->
+        <div class="section-title">I. THÔNG TIN HỌC VIÊN</div>
+
+        <!-- Photo Box -->
+        <div class="photo-box">
+            Ảnh 3x4
+        </div>
+
+        <div class="form-row">
+            <span class="form-label">Họ và tên học viên:</span>
+            <div class="dots"></div>
+        </div>
+
+        <div class="form-row">
+            <span class="form-label">Ngày sinh:</span>
+            <span style="letter-spacing: 2px;">......... / ......... / .............</span>
+            <span class="form-label" style="margin-left: 25px;">Giới tính:</span>
+            <span style="margin-right: 18px;"><span class="square-box"></span>Nam</span>
+            <span><span class="square-box"></span>Nữ</span>
+            <div class="dots" style="margin-left: 10px;"></div>
+        </div>
+
+        <div class="form-row">
+            <span class="form-label">Địa chỉ email:</span>
+            <div class="dots"></div>
+        </div>
+
+        <div class="form-row">
+            <span class="form-label">Số điện thoại liên hệ:</span>
+            <div class="dots"></div>
+        </div>
+
+        <div class="form-row">
+            <span class="form-label">Địa chỉ thường trú / Nơi ở hiện nay:</span>
+            <div class="dots"></div>
+        </div>
+
+        <div class="clear"></div>
+
+        <div class="divider"></div>
+
+        <!-- Section II: Thông tin học tập & Mục tiêu ban đầu -->
+        <div class="section-title">II. THÔNG TIN ĐĂNG KÝ HỌC TẬP</div>
+
+        <div class="form-row">
+            <span class="form-label">Ngôn ngữ đăng ký học:</span>
+            <span style="margin-right: 22px;"><span class="square-box"></span>Tiếng Anh</span>
+            <span style="margin-right: 22px;"><span class="square-box"></span>Tiếng Trung</span>
+            <span style="margin-right: 22px;"><span class="square-box"></span>Tiếng Hàn</span>
+            <span><span class="square-box"></span>Tiếng Nhật</span>
+        </div>
+
+        <div class="form-row" style="margin-top: 14px;">
+            <span class="form-label">Trình độ ban đầu (tự đánh giá):</span>
+            <span style="margin-right: 22px;"><span class="square-box"></span>Mới bắt đầu</span>
+            <span style="margin-right: 22px;"><span class="square-box"></span>Đã có kiến thức cơ bản</span>
+            <span><span class="square-box"></span>Trung cấp trở lên</span>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- Section III: Xác nhận của học viên -->
+        <div class="section-title">III. XÁC NHẬN CỦA HỌC VIÊN</div>
+        <p style="font-size: 12pt; text-align: justify; line-height: 1.6; margin-bottom: 10px;">
+            Tôi cam kết những thông tin đã kê khai trên là hoàn toàn chính xác và đồng ý tham gia rèn luyện theo đúng quy chế đào tạo trực tuyến của hệ thống.
+        </p>
+    </div>
+
+    <div>
+        <!-- Date line -->
+        <div class="footer-date">
+            Ngày ......... tháng ......... năm 20.........
+        </div>
+
+        <!-- Signatures -->
+        <table class="signature-table" cellpadding="0" cellspacing="0">
+            <tr>
+                <td class="signature-col">
+                    <strong>NGƯỜI TIẾP NHẬN HỒ SƠ</strong>
+                    <em>(Ký và ghi rõ họ tên)</em>
+                    <div class="signature-space"></div>
+                    <div class="signature-dots"></div>
+                </td>
+                <td class="signature-col">
+                    <strong>HỌC VIÊN ĐĂNG KÝ</strong>
+                    <em>(Ký và ghi rõ họ tên)</em>
+                    <div class="signature-space"></div>
+                    <div class="signature-dots"></div>
+                </td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+</body>
+</html>

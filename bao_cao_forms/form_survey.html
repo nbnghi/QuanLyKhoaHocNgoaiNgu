@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khảo sát mục tiêu học tập - E-Learning Ngoại Ngữ</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pastel: {
+                            ocean: '#5E9CAE',
+                            'ocean-dark': '#4C8597',
+                            light: '#E6F4F7',
+                            soft: '#D9EEF2',
+                            mint: '#A8DADC',
+                            bg: '#F7FAFC',
+                            dark: '#1E293B',
+                            muted: '#475569',
+                            success: '#B7E4C7',
+                            danger: '#FFCCD5'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #F0F4F8;
+            margin: 0;
+            padding: 24px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+        }
+        .browser-mockup {
+            width: 100%;
+            max-width: 1020px;
+            background: #FFFFFF;
+            border-radius: 18px;
+            box-shadow: 0 20px 45px -10px rgba(30, 41, 59, 0.12), 0 0 0 1px rgba(226, 232, 240, 0.8);
+            overflow: hidden;
+        }
+        .browser-header {
+            background: #F8FAFC;
+            border-bottom: 1px solid #E2E8F0;
+            padding: 12px 18px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .browser-dots {
+            display: flex;
+            gap: 7px;
+        }
+        .dot {
+            width: 11px;
+            height: 11px;
+            border-radius: 50%;
+        }
+        .dot-red { background: #FF5F56; }
+        .dot-yellow { background: #FFBD2E; }
+        .dot-green { background: #27C93F; }
+        .browser-url {
+            flex-grow: 1;
+            background: #FFFFFF;
+            border: 1px solid #E2E8F0;
+            border-radius: 8px;
+            padding: 6px 14px;
+            font-size: 12px;
+            color: #64748B;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            max-width: 540px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+
+<div class="browser-mockup">
+    <!-- Browser Top Bar -->
+    <div class="browser-header">
+        <div class="browser-dots">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+        </div>
+        <div class="browser-url">
+            <svg class="w-3.5 h-3.5 text-emerald-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd"></path></svg>
+            <span class="font-mono text-slate-700">http://localhost/QuanLyNgoaiNgu/index.php?action=survey</span>
+        </div>
+        <div class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">Khảo sát năng lực đầu vào</div>
+    </div>
+
+    <!-- App Top Navigation Bar -->
+    <header class="bg-white border-b border-slate-100 px-6 py-3.5 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-slate-900 text-white flex items-center justify-center text-lg font-bold shadow-xs">
+                🌐
+            </div>
+            <div>
+                <span class="text-base font-extrabold text-slate-900 tracking-tight leading-none block">
+                    E-Learning<span class="text-indigo-600">.</span>
+                </span>
+                <span class="text-[9px] text-slate-500 font-bold tracking-wider uppercase block mt-0.5">
+                    Học Ngoại Ngữ 4 Kỹ Năng
+                </span>
+            </div>
+        </div>
+        <div class="flex items-center gap-3">
+            <div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-50 border border-slate-200 text-xs text-slate-700">
+                <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                <span>Học viên: <strong class="text-pastel-dark">Nguyễn Văn An</strong></span>
+            </div>
+            <span class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-500 hover:text-slate-800">
+                Đăng xuất
+            </span>
+        </div>
+    </header>
+
+    <!-- Main Content Area: Form Card -->
+    <main class="bg-pastel-bg py-8 px-4 sm:px-8 flex justify-center">
+        <div class="w-full max-w-3xl bg-white border border-[#E6F4F7] rounded-2xl shadow-sm p-6 sm:p-8">
+            
+            <!-- Card Header -->
+            <div class="text-center mb-8">
+                <span class="inline-block px-3 py-1 bg-pastel-light text-pastel-ocean rounded-full text-xs font-bold mb-2.5 shadow-2xs">
+                    Bước 1: Khởi động
+                </span>
+                <h1 class="text-2xl font-bold text-pastel-dark">Khảo sát cá nhân hóa lộ trình</h1>
+                <p class="text-xs text-pastel-muted mt-1.5">
+                    Chọn ngôn ngữ mục tiêu và thời gian học mỗi ngày để hệ thống đề xuất lộ trình tối ưu
+                </p>
+            </div>
+
+            <!-- Form -->
+            <form class="space-y-6" onsubmit="return false;">
+
+                <!-- Câu hỏi 1: Chọn Ngôn Ngữ -->
+                <div>
+                    <label class="block text-sm font-bold text-pastel-dark mb-3 flex items-center gap-2">
+                        <span class="w-6 h-6 rounded-full bg-pastel-light text-pastel-ocean text-xs font-bold flex items-center justify-center">1</span>
+                        <span>Bạn muốn bắt đầu học ngôn ngữ nào?</span>
+                    </label>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                        
+                        <!-- Option 1: Tiếng Anh (Đang chọn) -->
+                        <div class="relative flex flex-col items-center justify-center p-4 rounded-2xl border-2 border-pastel-ocean bg-pastel-light/40 cursor-pointer transition shadow-2xs">
+                            <span class="absolute top-2.5 right-2.5 w-4 h-4 rounded-full bg-pastel-ocean text-white flex items-center justify-center text-[10px] font-bold">✓</span>
+                            <span class="text-3xl mb-1.5">🇬🇧</span>
+                            <span class="font-bold text-sm text-pastel-dark">Tiếng Anh</span>
+                            <span class="text-[10px] text-pastel-ocean font-bold mt-0.5 uppercase tracking-wide">EN (CEFR)</span>
+                        </div>
+
+                        <!-- Option 2: Tiếng Trung -->
+                        <div class="relative flex flex-col items-center justify-center p-4 rounded-2xl border-2 border-slate-100 bg-white hover:border-pastel-ocean/50 cursor-pointer transition">
+                            <span class="text-3xl mb-1.5">🇨🇳</span>
+                            <span class="font-bold text-sm text-pastel-dark">Tiếng Trung</span>
+                            <span class="text-[10px] text-slate-400 font-semibold mt-0.5 uppercase tracking-wide">ZH (HSK)</span>
+                        </div>
+
+                        <!-- Option 3: Tiếng Hàn -->
+                        <div class="relative flex flex-col items-center justify-center p-4 rounded-2xl border-2 border-slate-100 bg-white hover:border-pastel-ocean/50 cursor-pointer transition">
+                            <span class="text-3xl mb-1.5">🇰🇷</span>
+                            <span class="font-bold text-sm text-pastel-dark">Tiếng Hàn</span>
+                            <span class="text-[10px] text-slate-400 font-semibold mt-0.5 uppercase tracking-wide">KO (TOPIK)</span>
+                        </div>
+
+                        <!-- Option 4: Tiếng Nhật -->
+                        <div class="relative flex flex-col items-center justify-center p-4 rounded-2xl border-2 border-slate-100 bg-white hover:border-pastel-ocean/50 cursor-pointer transition">
+                            <span class="text-3xl mb-1.5">🇯🇵</span>
+                            <span class="font-bold text-sm text-pastel-dark">Tiếng Nhật</span>
+                            <span class="text-[10px] text-slate-400 font-semibold mt-0.5 uppercase tracking-wide">JA (JLPT)</span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Câu hỏi 2: Mục Tiêu Học Tập -->
+                <div>
+                    <label class="block text-sm font-bold text-pastel-dark mb-3 flex items-center gap-2">
+                        <span class="w-6 h-6 rounded-full bg-pastel-light text-pastel-ocean text-xs font-bold flex items-center justify-center">2</span>
+                        <span>Mục tiêu trọng tâm của bạn là gì?</span>
+                    </label>
+                    <div class="space-y-2.5">
+
+                        <!-- Target Option 1 (Đang chọn) -->
+                        <div class="flex items-center gap-3 p-3.5 rounded-xl border-2 border-pastel-ocean bg-pastel-light/40 cursor-pointer transition shadow-2xs">
+                            <div class="w-4 h-4 rounded-full border-2 border-pastel-ocean flex items-center justify-center">
+                                <div class="w-2 h-2 rounded-full bg-pastel-ocean"></div>
+                            </div>
+                            <span class="text-sm font-bold text-pastel-dark">Giao tiếp đời sống và phản xạ tự nhiên 4 kỹ năng</span>
+                            <span class="ml-auto text-[10px] px-2 py-0.5 rounded-md bg-pastel-ocean text-white font-semibold">Khuyên chọn</span>
+                        </div>
+
+                        <!-- Target Option 2 -->
+                        <div class="flex items-center gap-3 p-3.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+                            <div class="w-4 h-4 rounded-full border border-slate-300"></div>
+                            <span class="text-sm font-medium text-slate-700">Phục vụ công việc, phỏng vấn và thăng tiến nghề nghiệp</span>
+                        </div>
+
+                        <!-- Target Option 3 -->
+                        <div class="flex items-center gap-3 p-3.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+                            <div class="w-4 h-4 rounded-full border border-slate-300"></div>
+                            <span class="text-sm font-medium text-slate-700">Luyện thi chứng chỉ quốc tế (IELTS/HSK/TOPIK/JLPT)</span>
+                        </div>
+
+                        <!-- Target Option 4 -->
+                        <div class="flex items-center gap-3 p-3.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+                            <div class="w-4 h-4 rounded-full border border-slate-300"></div>
+                            <span class="text-sm font-medium text-slate-700">Du học, định cư hoặc yêu thích văn hóa ngôn ngữ</span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Câu hỏi 3: Thời Gian Học Mỗi Ngày -->
+                <div>
+                    <label class="block text-sm font-bold text-pastel-dark mb-3 flex items-center gap-2">
+                        <span class="w-6 h-6 rounded-full bg-pastel-light text-pastel-ocean text-xs font-bold flex items-center justify-center">3</span>
+                        <span>Bạn có thể dành bao nhiêu thời gian mỗi ngày?</span>
+                    </label>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+
+                        <!-- Time 1 -->
+                        <div class="p-3 rounded-xl border border-slate-200 text-center cursor-pointer hover:border-pastel-ocean transition">
+                            <span class="text-xs font-semibold text-slate-700 block">15 phút/ngày</span>
+                            <span class="text-[10px] text-slate-400 block mt-0.5">Duy trì thói quen</span>
+                        </div>
+
+                        <!-- Time 2 (Đang chọn) -->
+                        <div class="p-3 rounded-xl border-2 border-pastel-ocean bg-pastel-ocean text-white text-center cursor-pointer transition shadow-xs">
+                            <span class="text-xs font-bold block">30 phút/ngày</span>
+                            <span class="text-[10px] text-pastel-light block mt-0.5">Tiến độ chuẩn ★</span>
+                        </div>
+
+                        <!-- Time 3 -->
+                        <div class="p-3 rounded-xl border border-slate-200 text-center cursor-pointer hover:border-pastel-ocean transition">
+                            <span class="text-xs font-semibold text-slate-700 block">1 giờ/ngày</span>
+                            <span class="text-[10px] text-slate-400 block mt-0.5">Bứt phá nhanh</span>
+                        </div>
+
+                        <!-- Time 4 -->
+                        <div class="p-3 rounded-xl border border-slate-200 text-center cursor-pointer hover:border-pastel-ocean transition">
+                            <span class="text-xs font-semibold text-slate-700 block">2 giờ/ngày</span>
+                            <span class="text-[10px] text-slate-400 block mt-0.5">Cường độ cao</span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="pt-5 border-t border-slate-100 flex flex-col sm:flex-row gap-3">
+                    <button type="button" class="flex-1 py-3.5 px-4 bg-pastel-ocean hover:bg-pastel-ocean-dark text-white font-bold rounded-xl text-sm transition shadow-sm text-center flex items-center justify-center gap-2">
+                        <span>🎯</span>
+                        <span>Lưu Khảo Sát & Làm Test Đầu Vào Ngay (Khuyên dùng)</span>
+                    </button>
+                    <button type="button" class="py-3.5 px-6 bg-pastel-light hover:bg-pastel-soft text-pastel-ocean font-bold rounded-xl text-sm transition text-center flex items-center justify-center gap-2">
+                        <span>🗺️</span>
+                        <span>Lưu & Vào Lộ Trình Học</span>
+                    </button>
+                </div>
+
+            </form>
+
+        </div>
+    </main>
+
+    <!-- Sub Footer Note -->
+    <footer class="bg-white border-t border-slate-100 px-6 py-2.5 text-center text-[11px] text-slate-400">
+        Khảo sát nhằm phân loại năng lực đầu vào và cá nhân hóa lộ trình 4 kỹ năng (Nghe – Nói – Đọc – Viết)
+    </footer>
+</div>
+
+</body>
+</html>
